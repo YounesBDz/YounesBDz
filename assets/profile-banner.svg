@@ -1,32 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">YounesBDz — Rust Developer</title>
-<desc id="desc">A dark navy and electric blue developer banner with abstract circuitry and Rust-inspired geometric accents.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#101f3d"/><stop offset="1" stop-color="#07101f"/></linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35d5ff"/><stop offset="1" stop-color="#4776ff"/></linearGradient>
-  <radialGradient id="orb"><stop stop-color="#287eff" stop-opacity=".32"/><stop offset="1" stop-color="#287eff" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7bbcff" stroke-opacity=".09" stroke-width="1"/></pattern>
-</defs>
-<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
-<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
-<circle cx="970" cy="155" r="270" fill="url(#orb)"/>
-<g fill="none" stroke="url(#glow)" stroke-opacity=".45" stroke-width="2">
- <path d="M760 0V70H840V120H930V190H1040V260H1200"/>
- <path d="M880 0V44H960V92H1080V145H1200"/>
- <path d="M720 360V300H810V250H900V210H1010"/>
- <path d="M1100 0V58H1150V115H1200"/>
- <circle cx="840" cy="70" r="5" fill="#35d5ff"/><circle cx="930" cy="190" r="5" fill="#35d5ff"/><circle cx="1080" cy="92" r="5" fill="#35d5ff"/><circle cx="810" cy="300" r="5" fill="#35d5ff"/>
-</g>
-<g transform="translate(930 178)" opacity=".9">
- <path d="M0 -92L80 -46V46L0 92L-80 46V-46Z" fill="#102b50" stroke="#35cfff" stroke-width="2"/>
- <path d="M-34 -22L0 -42L34 -22V22L0 42L-34 22Z" fill="none" stroke="#7ba7ff" stroke-width="3"/>
- <path d="M-18 -9L0 -20L18 -9V12L0 23L-18 12Z" fill="url(#glow)" opacity=".8"/>
-</g>
-<g font-family="Inter,Segoe UI,Arial,sans-serif">
- <text x="78" y="132" fill="#8bdfff" font-size="17" font-weight="700" letter-spacing="5">SOFTWARE DEVELOPER</text>
- <text x="74" y="205" fill="#f3f7ff" font-size="66" font-weight="800" letter-spacing="-2">YounesBDz</text>
- <rect x="78" y="232" width="82" height="4" rx="2" fill="url(#glow)"/>
- <text x="78" y="278" fill="#b9c9e3" font-size="24" font-weight="500">Rust  ·  Tauri  ·  Windows Desktop</text>
- <text x="78" y="318" fill="#6f8db8" font-size="14" letter-spacing="3">BUILDING FAST · PRIVATE · USEFUL SOFTWARE</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B16"/>
+      <stop offset="50%" stop-color="#12172E"/>
+      <stop offset="100%" stop-color="#0A1B2A"/>
+    </linearGradient>
+    <radialGradient id="gViolet" cx="16%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gEmerald" cx="84%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#gViolet)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#gEmerald)"/>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="19" fill="none" stroke="#253152" stroke-width="2"/>
+
+  <!-- Geometric Grid Accent -->
+  <g fill="#38BDF8" opacity="0.14">
+    <circle cx="960" cy="52" r="2"/><circle cx="990" cy="52" r="2"/><circle cx="1020" cy="52" r="2"/><circle cx="1050" cy="52" r="2"/><circle cx="1080" cy="52" r="2"/><circle cx="1110" cy="52" r="2"/>
+    <circle cx="960" cy="82" r="2"/><circle cx="990" cy="82" r="2"/><circle cx="1020" cy="82" r="2"/><circle cx="1050" cy="82" r="2"/><circle cx="1080" cy="82" r="2"/><circle cx="1110" cy="82" r="2"/>
+    <circle cx="960" cy="112" r="2"/><circle cx="990" cy="112" r="2"/><circle cx="1020" cy="112" r="2"/><circle cx="1050" cy="112" r="2"/><circle cx="1080" cy="112" r="2"/><circle cx="1110" cy="112" r="2"/>
+  </g>
+
+  <!-- Monogram Emblem -->
+  <g transform="translate(82, 82)">
+    <rect width="136" height="136" rx="28" fill="#0F1528" stroke="url(#boltGrad)" stroke-width="3"/>
+    <path d="M40 38 L68 74 L96 38 M68 74 V104" fill="none" stroke="url(#boltGrad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Text -->
+  <text x="256" y="132" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" fill="url(#brandGrad)" letter-spacing="-1">YounesBDz</text>
+  <text x="258" y="172" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="21" font-weight="500" fill="#94A3B8">Windows Systems &amp; Rust Developer · Building Fast, 100% Offline, Open-Source Desktop Utilities</text>
+
+  <!-- Pills -->
+  <g transform="translate(258, 200)" font-family="Cascadia Code, Consolas, monospace" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="150" height="32" rx="16" fill="#7C3AED" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.45"/>
+    <text x="75" y="21" text-anchor="middle" fill="#DDD6FE">RUST · TAURI v2</text>
+
+    <rect x="164" y="0" width="160" height="32" rx="16" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="244" y="21" text-anchor="middle" fill="#7DD3FC">WIN32 SYSTEMS</text>
+
+    <rect x="338" y="0" width="166" height="32" rx="16" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.45"/>
+    <text x="421" y="21" text-anchor="middle" fill="#6EE7B7">100% OFFLINE APPS</text>
+
+    <rect x="518" y="0" width="174" height="32" rx="16" fill="#FACC15" fill-opacity="0.15" stroke="#FACC15" stroke-opacity="0.45"/>
+    <text x="605" y="21" text-anchor="middle" fill="#FDE047">VERIFIED BUILDS</text>
+  </g>
 </svg>
