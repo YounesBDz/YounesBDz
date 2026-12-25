@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="YounesBDz — Windows Systems & Rust Developer" />
+<img src="https://raw.githubusercontent.com/YounesBDz/YounesBDz/main/assets/profile-banner.png" width="100%" alt="YounesBDz — Windows Systems & Rust Developer" />
 
 <br /><br />
 
