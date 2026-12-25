@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">YounesBDz — Rust Developer</title>
+<desc id="desc">A dark navy and electric blue developer banner with abstract circuitry and Rust-inspired geometric accents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#101f3d"/><stop offset="1" stop-color="#07101f"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35d5ff"/><stop offset="1" stop-color="#4776ff"/></linearGradient>
+  <radialGradient id="orb"><stop stop-color="#287eff" stop-opacity=".32"/><stop offset="1" stop-color="#287eff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7bbcff" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<circle cx="970" cy="155" r="270" fill="url(#orb)"/>
+<g fill="none" stroke="url(#glow)" stroke-opacity=".45" stroke-width="2">
+ <path d="M760 0V70H840V120H930V190H1040V260H1200"/>
+ <path d="M880 0V44H960V92H1080V145H1200"/>
+ <path d="M720 360V300H810V250H900V210H1010"/>
+ <path d="M1100 0V58H1150V115H1200"/>
+ <circle cx="840" cy="70" r="5" fill="#35d5ff"/><circle cx="930" cy="190" r="5" fill="#35d5ff"/><circle cx="1080" cy="92" r="5" fill="#35d5ff"/><circle cx="810" cy="300" r="5" fill="#35d5ff"/>
+</g>
+<g transform="translate(930 178)" opacity=".9">
+ <path d="M0 -92L80 -46V46L0 92L-80 46V-46Z" fill="#102b50" stroke="#35cfff" stroke-width="2"/>
+ <path d="M-34 -22L0 -42L34 -22V22L0 42L-34 22Z" fill="none" stroke="#7ba7ff" stroke-width="3"/>
+ <path d="M-18 -9L0 -20L18 -9V12L0 23L-18 12Z" fill="url(#glow)" opacity=".8"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="78" y="132" fill="#8bdfff" font-size="17" font-weight="700" letter-spacing="5">SOFTWARE DEVELOPER</text>
+ <text x="74" y="205" fill="#f3f7ff" font-size="66" font-weight="800" letter-spacing="-2">YounesBDz</text>
+ <rect x="78" y="232" width="82" height="4" rx="2" fill="url(#glow)"/>
+ <text x="78" y="278" fill="#b9c9e3" font-size="24" font-weight="500">Rust  ·  Tauri  ·  Windows Desktop</text>
+ <text x="78" y="318" fill="#6f8db8" font-size="14" letter-spacing="3">BUILDING FAST · PRIVATE · USEFUL SOFTWARE</text>
+</g>
+</svg>
