@@ -8,7 +8,7 @@
 ![Tauri v2](https://img.shields.io/badge/Tauri%20v2-Desktop%20Apps-24C8DB?style=flat&logo=tauri&logoColor=white&labelColor=1E293B)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat&logo=windows11&logoColor=white&labelColor=1E293B)
 ![Philosophy: 100% Offline](https://img.shields.io/badge/Philosophy-100%25%20Offline%20%26%20Zero%20Telemetry-10B981?style=flat&labelColor=1E293B)
-![License: MIT](https://img.shields.io/badge/Open%20Source-MIT-3B82F6?style=flat&logo=opensourceinitiative&logoColor=white&labelColor=1E293B)
+![License: MIT / Apache-2.0](https://img.shields.io/badge/Open%20Source-MIT%20%2F%20Apache--2.0-3B82F6?style=flat&logo=opensourceinitiative&logoColor=white&labelColor=1E293B)
 
 </div>
 
@@ -16,18 +16,35 @@
 
 ### About Me
 
-I build **fast, lightweight, 100% offline Windows 10/11 desktop utilities** using **Rust**, **Tauri v2**, and native **Win32 APIs**.
+I build **fast, lightweight, 100% offline Windows 10/11 desktop utilities & multimedia engines** using **Rust**, **Tauri v2**, and native **Win32 / Direct3D 11 APIs**.
 
 Every tool I publish follows three non-negotiable engineering principles:
 - **Zero Telemetry & 100% Offline** — no ads, no background daemons, no hidden network calls.
-- **Reversible & Safe by Design** — automatic per-machine backups, diff-before-undo drift protection, and dry-run previews before deleting files.
-- **Cryptographically Verified Builds** — compiled directly on GitHub Actions with `cargo clippy -- -D warnings` and `actions/attest-build-provenance`.
+- **Reversible & Safe by Design** — automatic per-machine backups, zero DLL injection, and dry-run previews before modifying or deleting files.
+- **Cryptographically Verified Builds** — compiled directly on GitHub Actions with `actions/attest-build-provenance` and `SHA256SUMS.txt`.
 
 ---
 
 ### Featured Open-Source Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/YounesBDz/pulse-capture">Pulse Capture</a> — Zero-Copy Windows 10/11 Game Recorder</h3>
+      <p>
+        <a href="https://github.com/YounesBDz/pulse-capture/releases/latest"><img src="https://img.shields.io/github/v/release/YounesBDz/pulse-capture?style=flat&color=7C5CFF&labelColor=1E293B" alt="Pulse Capture Release" /></a>
+        <a href="https://github.com/YounesBDz/pulse-capture/stargazers"><img src="https://img.shields.io/github/stars/YounesBDz/pulse-capture?style=flat&color=FACC15&labelColor=1E293B" alt="Pulse Capture Stars" /></a>
+        <a href="https://github.com/YounesBDz/pulse-capture/releases"><img src="https://img.shields.io/github/downloads/YounesBDz/pulse-capture/total?style=flat&color=22D3EE&labelColor=1E293B" alt="Pulse Capture Downloads" /></a>
+      </p>
+      <p>A <strong>~12 MB universal Windows 10/11 game &amp; screen recorder</strong> in pure Rust + Tauri v2 with an NVIDIA App-inspired dark/light glass UI.</p>
+      <ul>
+        <li><strong>Zero-Copy NVENC D3D11</strong> (<code>host_bytes = 0</code>) on NVIDIA + automatic <strong>AMD AMF / Intel Quick Sync / Software H.264</strong> fallback for all PCs</li>
+        <li><strong>Zero DLL Injection</strong> (<code>Windows.Graphics.Capture</code> Full Screen / Display / Window) + <strong>120 FPS</strong> 1 ms QPC pacing + QPC drift-locked WASAPI AAC audio</li>
+        <li><strong>GOP Instant Replay in RAM</strong> (30s–20m, <code>Alt+F10</code>), in-app video preview gallery, draggable/compact floating overlay, System Tray &amp; Win32 global hotkeys</li>
+      </ul>
+      <p><a href="https://github.com/YounesBDz/pulse-capture"><strong>Explore Repo &rarr;</strong></a> &nbsp;·&nbsp; <a href="https://github.com/YounesBDz/pulse-capture/releases/latest"><strong>Download Windows Installer (.EXE) &rarr;</strong></a></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/YounesBDz/voltopt">VoltOpt</a> — Premium Windows PC &amp; Gaming Optimizer</h3>
@@ -70,9 +87,9 @@ Every tool I publish follows three non-negotiable engineering principles:
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri%20v2-24C8DB?style=for-the-badge&logo=tauri&logoColor=0B0D18)
-![Windows](https://img.shields.io/badge/Win32%20API-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+![Windows](https://img.shields.io/badge/Win32%20%2F%20D3D11-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
+![NVENC](https://img.shields.io/badge/NVENC%20%2F%20MediaFoundation-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![TypeScript](https://img.shields.io/badge/React%20%2F%20TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
