@@ -10,6 +10,10 @@
 ![Philosophy: 100% Offline](https://img.shields.io/badge/Philosophy-100%25%20Offline%20%26%20Zero%20Telemetry-10B981?style=flat&labelColor=1E293B)
 ![License: MIT / Apache-2.0](https://img.shields.io/badge/Open%20Source-MIT%20%2F%20Apache--2.0-3B82F6?style=flat&logo=opensourceinitiative&logoColor=white&labelColor=1E293B)
 
+<br />
+
+[![Rustyard crew: Deckhand](https://rustyard.store/crew/deckhand.svg)](https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AYounesBDz)
+
 </div>
 
 ---
@@ -36,13 +40,13 @@ Every tool I publish follows three non-negotiable engineering principles:
         <a href="https://github.com/YounesBDz/pulse-capture/stargazers"><img src="https://img.shields.io/github/stars/YounesBDz/pulse-capture?style=flat&color=FACC15&labelColor=1E293B" alt="Pulse Capture Stars" /></a>
         <a href="https://github.com/YounesBDz/pulse-capture/releases"><img src="https://img.shields.io/github/downloads/YounesBDz/pulse-capture/total?style=flat&color=22D3EE&labelColor=1E293B" alt="Pulse Capture Downloads" /></a>
       </p>
-      <p>A <strong>~12 MB universal Windows 10/11 game &amp; screen recorder</strong> in pure Rust + Tauri v2 with an NVIDIA App-inspired dark/light glass UI.</p>
+      <p>A <strong>100% Pure Rust universal Windows 10/11 game &amp; screen recorder</strong> with a native GPU UI (zero WebView2 / zero Electron) and dark/light glass themes.</p>
       <ul>
         <li><strong>Zero-Copy NVENC D3D11</strong> (<code>host_bytes = 0</code>) on NVIDIA + automatic <strong>AMD AMF / Intel Quick Sync / Software H.264</strong> fallback for all PCs</li>
         <li><strong>Zero DLL Injection</strong> (<code>Windows.Graphics.Capture</code> Full Screen / Display / Window) + <strong>120 FPS</strong> 1 ms QPC pacing + QPC drift-locked WASAPI AAC audio</li>
         <li><strong>GOP Instant Replay in RAM</strong> (30s–20m, <code>Alt+F10</code>), in-app video preview gallery, draggable/compact floating overlay, System Tray &amp; Win32 global hotkeys</li>
       </ul>
-      <p><a href="https://github.com/YounesBDz/pulse-capture"><strong>Explore Repo &rarr;</strong></a> &nbsp;·&nbsp; <a href="https://github.com/YounesBDz/pulse-capture/releases/latest"><strong>Download Windows Installer (.EXE) &rarr;</strong></a></p>
+      <p><a href="https://github.com/YounesBDz/pulse-capture"><strong>Explore Repo &rarr;</strong></a> &nbsp;·&nbsp; <a href="https://github.com/YounesBDz/pulse-capture/releases/latest"><strong>Download Windows Installer (.EXE) &rarr;</strong></a> &nbsp;·&nbsp; <a href="https://rustyard.store/apps/pulse-capture/"><strong>Listed on Rustyard &rarr;</strong></a></p>
     </td>
   </tr>
   <tr>
